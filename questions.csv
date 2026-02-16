@@ -1,0 +1,50 @@
+What is the correct way to create a function in Python?,def myFunction():,function myFunction():,create myFunction():,func myFunction():,A
+Which data type is used to store text in Python?,int,str,float,bool,B
+What will print(type([1 2 3])) output?,<class 'tuple'>,<class 'list'>,<class 'dict'>,<class 'set'>,B
+How do you start a comment in Python?,//,#,/*,--,B
+What is the output of print(2 ** 3)?,5,6,8,9,C
+Which keyword is used to create a class in Python?,class,def,function,object,A
+What does the len() function do?,Returns the length of an object,Returns the type of an object,Returns the last element,Deletes an object,A
+How do you create a dictionary in Python?,{},[],(),(()),A
+What is the correct way to import a module named 'math'?,include math,import math,using math,require math,B
+Which of these is NOT a valid Python data type?,list,tuple,array,dict,C
+What will print(10 // 3) output?,3.33,3.0,3,4,C
+How do you create a tuple with one element?,x = (1),x = (1 comma),x = [1],x = {1},B
+What is the output of print('Hello'[0])?,H,e,Hello,Error,A
+Which operator is used for exponentiation in Python?,^,**,exp(),pow,B
+What does the append() method do to a list?,Removes the last element,Adds an element to the end,Sorts the list,Reverses the list,B
+How do you check if a key exists in a dictionary?,key in dict,dict.has(key),dict.contains(key),key.exists(dict),A
+What is the output of print(bool(0))?,True,False,0,None,B
+Which loop is guaranteed to execute at least once in Python?,for loop,while loop,Neither,Both,C
+What does the break statement do?,Exits the loop,Skips to next iteration,Stops the program,Pauses execution,A
+How do you open a file for reading in Python?,open('file.txt' with 'r'),open('file.txt'),open('file.txt' with 'w'),Both A and B,D
+What is the correct syntax for a lambda function?,lambda x: x + 1,def lambda(x): x + 1,lambda(x) { x + 1 },function x: x + 1,A
+Which method converts a string to lowercase?,lower(),toLower(),lowercase(),caseLower(),A
+What is the output of print(list(range(3)))?,['0' '1' '2'],[0 1 2],[1 2 3],[0 1 2 3],B
+How do you handle exceptions in Python?,try-catch,try-except,catch-throw,error-handle,B
+What does the continue statement do in a loop?,Exits the loop,Skips to next iteration,Restarts the loop,Pauses execution,B
+Which function is used to get user input in Python?,input(),get(),read(),scan(),A
+What is the output of print(3 == '3')?,True,False,Error,None,B
+How do you create a set in Python?,{1 2 3},set([1 2 3]),Both A and B,<1 2 3>,C
+What does the strip() method do?,Removes whitespace from both ends,Removes all spaces,Converts to lowercase,Splits the string,A
+Which of these is a mutable data type?,tuple,string,list,int,C
+What is the output of print(not True)?,True,False,1,0,B
+How do you define a default parameter in a function?,def func(x=5):,def func(x:5):,def func(x==5):,def func(x->5):,A
+What does the extend() method do to a list?,Adds one element,Adds multiple elements,Removes elements,Sorts the list,B
+Which keyword is used to define an anonymous function?,lambda,def,function,anonymous,A
+What is the output of print('Python'.upper())?,python,PYTHON,Python,pYTHON,B
+How do you create a multi-line string in Python?,Using triple quotes,Using backslash,Using parentheses,Both A and B,D
+What does the pop() method return?,The removed element,True,False,None,A
+Which operator checks for identity?,==,is,===,equals,B
+What is the output of print(10 % 3)?,0,1,2,3,B
+How do you create a list comprehension?,{x for x in range(10)},[x for x in range(10)],(x for x in range(10)),<x for x in range(10)>,B
+What does the join() method do?,Joins two lists,Joins strings with a separator,Merges dictionaries,Combines tuples,B
+Which function returns the absolute value?,abs(),absolute(),fabs(),mod(),A
+What is the output of print(type(None))?,<class 'None'>,<class 'NoneType'>,<class 'null'>,<class 'void'>,B
+How do you convert a string to an integer?,int(),toInt(),integer(),parse(),A
+What does the split() method return?,A string,A list,A tuple,A dictionary,B
+Which keyword is used to exit a function?,return,exit,break,stop,A
+What is the output of print([1 2] + [3 4])?,Error,[1 2 3 4],[1 3 2 4],[[1 2] [3 4]],B
+How do you check the type of a variable?,type(),typeof(),checkType(),varType(),A
+What does the reversed() function return?,A reversed list,A reversed iterator,A reversed string,A reversed tuple,B
+What is the output of print(5 / 2)?,2,2.0,2.5,3,C
